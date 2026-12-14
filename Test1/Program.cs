@@ -47,12 +47,6 @@ namespace Test1
             var otvet = new DataTable().Compute(chislo, null);
 
             Console.WriteLine($"Ответ: {otvet}");
-
-
-
-
-
-
         }
 
 
