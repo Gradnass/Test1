@@ -1,3 +1,5 @@
 <Solution>
-  <Project Path="ConsoleApp1/ConsoleApp1.csproj" />
+  <Project Path="ConsoleApp2/Змейка.csproj" Id="95a4347b-c8b1-4192-bbcc-2804531adca4" />
+  <Project Path="Test1/Test1.csproj" Id="96d0c96c-d11e-4f4f-a115-7d8f662414c2" />
+  <Project Path="Обучение С#/Обучение С#.csproj" Id="33400abd-c942-4a6a-99be-98349ccf21a7" />
 </Solution>

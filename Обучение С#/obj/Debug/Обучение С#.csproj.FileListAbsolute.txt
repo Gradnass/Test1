@@ -1,0 +1,7 @@
+C:\Users\Admin\source\repos\Test1\Обучение С#\bin\Debug\Обучение С#.exe.config
+C:\Users\Admin\source\repos\Test1\Обучение С#\bin\Debug\Обучение С#.exe
+C:\Users\Admin\source\repos\Test1\Обучение С#\bin\Debug\Обучение С#.pdb
+C:\Users\Admin\source\repos\Test1\Обучение С#\obj\Debug\Обучение С#.csproj.AssemblyReference.cache
+C:\Users\Admin\source\repos\Test1\Обучение С#\obj\Debug\Обучение С#.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\Test1\Обучение С#\obj\Debug\Обучение С#.exe
+C:\Users\Admin\source\repos\Test1\Обучение С#\obj\Debug\Обучение С#.pdb
