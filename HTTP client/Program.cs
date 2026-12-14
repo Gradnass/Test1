@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Net.Http;
 using System.Text;
+using System.Text.RegularExpressions;
 using System.Threading.Tasks;
 
 namespace HTTP_client
@@ -13,17 +14,29 @@ namespace HTTP_client
 
         static async Task Main()
         {
-            // Call asynchronous network methods in a try/catch block to handle exceptions.
+            // Вызываtv асинхронные сетевые методы в блоке try/catch для обработки исключений.
             try
             {
                 HttpResponseMessage response = await client.GetAsync("http://192.168.0.215");
 
                 response.EnsureSuccessStatusCode();
                 string responseBody = await response.Content.ReadAsStringAsync();
-                // Above three lines can be replaced with new helper method below
-                // string responseBody = await client.GetStringAsync(uri);
 
-                Console.WriteLine(responseBody);
+                Match match = Regex.Match(responseBody, "<!DOCTYPE html>");
+
+                if (match.Success)
+
+                {
+                    string doctype = match.Value;
+
+                    Console.WriteLine("Найдено: " + doctype);
+                }
+
+                
+
+
+
+
             }
             catch (HttpRequestException e)
             {
