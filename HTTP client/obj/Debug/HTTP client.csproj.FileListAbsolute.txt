@@ -1,0 +1,7 @@
+C:\Users\Admin\source\repos\Test1\HTTP client\bin\Debug\HTTP client.exe.config
+C:\Users\Admin\source\repos\Test1\HTTP client\bin\Debug\HTTP client.exe
+C:\Users\Admin\source\repos\Test1\HTTP client\bin\Debug\HTTP client.pdb
+C:\Users\Admin\source\repos\Test1\HTTP client\obj\Debug\HTTP client.csproj.AssemblyReference.cache
+C:\Users\Admin\source\repos\Test1\HTTP client\obj\Debug\HTTP client.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\Test1\HTTP client\obj\Debug\HTTP client.exe
+C:\Users\Admin\source\repos\Test1\HTTP client\obj\Debug\HTTP client.pdb
