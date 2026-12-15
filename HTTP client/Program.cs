@@ -1,10 +1,12 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.IO;
 using System.Linq;
 using System.Net.Http;
 using System.Text;
 using System.Text.RegularExpressions;
 using System.Threading.Tasks;
+using System.Web;
 
 namespace HTTP_client
 {
@@ -20,8 +22,11 @@ namespace HTTP_client
                 HttpResponseMessage response = await client.GetAsync("http://192.168.0.215");
 
                 response.EnsureSuccessStatusCode();
+
                 string responseBody = await response.Content.ReadAsStringAsync();
 
+                
+                
                 Match match = Regex.Match(responseBody, "<!DOCTYPE html>");
 
                 if (match.Success)
@@ -32,8 +37,15 @@ namespace HTTP_client
                     Console.WriteLine("Найдено: " + doctype);
                 }
 
-                
+                {
+                    string[] lines = responseBody.Split(new[] { "\r\n", "\r", "\n" }, StringSplitOptions.None);
 
+                    Console.WriteLine($"Количество строк: {lines.Length}");
+
+                    
+
+
+                }
 
 
 
